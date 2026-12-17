@@ -1,94 +1,39 @@
-# Next.js Fundamentals & Web Application Frameworks II
+# Next.js Fundamentals
 
-> A comprehensive, structured learning repository covering core Next.js, React, and TypeScript concepts through hands-on programs, component libraries, dynamic routing, rendering strategies, and exercises.
+> Coursework and practice programs for learning TypeScript, React, and the Next.js App Router, organised by unit.
 
----
+## Getting Started
 
-## Repository Structure
+### Prerequisites
 
-```
-WAF II/
-├── Unit-1/
-│   ├── assignment-01/          # Basic TypeScript programming exercises
-│   ├── assignment-02/          # Student management TypeScript & React Component exercises
-│   └── nextjs-programs/
-│       ├── first-app/          # Next.js App Router (Layouts, Routing, Components, Error handling)
-│       ├── second-app/         # Next.js App Router (About & Dashboard routes)
-│       ├── env_variable/       # Next.js Environment Variables configuration app
-│       └── typescript-programs/# Standalone TypeScript core language examples
-└── Unit-2/
-    ├── assignment-01/
-    │   ├── reusable-button-component/ # Reusable React UI button component
-    │   └── user-card/                 # Interactive user profile card component
-    └── dynamic-routes/         # Next.js App Router: Dynamic Routing, CSR/SSR, & Styling
+- Node.js 20.9 or higher
+- npm
+
+### Running a Next.js App
+
+Each app is a separate project with its own dependencies. Install and run it from its own folder:
+
+```bash
+git clone https://github.com/Vaibhav-S-Gowda/nextjs-fundamentals.git
+cd nextjs-fundamentals/Unit-2/dynamic-routes
+npm install
+npm run dev
 ```
 
----
+Then open [http://localhost:3000](http://localhost:3000).
 
-## Curriculum Modules
+### Running a TypeScript Program
 
-### Unit 1 — Foundations & Core Concepts
+From the repository root:
 
-#### `assignment-01` — TypeScript Basics
-Collection of foundational TypeScript exercises covering math operations, control flows, and string manipulation.
-
-| File | Topic / Purpose |
-|------|-----------------|
-| [`01-area-rectangle.ts`](Unit-1/assignment-01/01-area-rectangle.ts) | Area of a rectangle calculator |
-| [`02-swap-numbers.ts`](Unit-1/assignment-01/02-swap-numbers.ts) | Variable swapping algorithms |
-| [`03-calculate-grade.ts`](Unit-1/assignment-01/03-calculate-grade.ts) | Grading scale evaluator |
-| [`04-check-pos-neg.ts`](Unit-1/assignment-01/04-check-pos-neg.ts) | Number sign classifier |
-| [`05-square-number.ts`](Unit-1/assignment-01/05-square-number.ts) | Exponentiation helper |
-| [`06-check-prime.ts`](Unit-1/assignment-01/06-check-prime.ts) | Prime number checker |
-| [`07-reverse-string.ts`](Unit-1/assignment-01/07-reverse-string.ts) | String reversal function |
-| [`08-smallest-in-an-array.ts`](Unit-1/assignment-01/08-smallest-in-an-array.ts) | Array minimum value finder |
-| [`09-sum-and-average.ts`](Unit-1/assignment-01/09-sum-and-average.ts) | Numerical array aggregate operations |
-| [`10-reverse-array.ts`](Unit-1/assignment-01/10-reverse-array.ts) | Array inversion algorithm |
-
-#### `assignment-02` — Student Management
-TypeScript interfaces and React component models for managing student datasets.
-
-| File | Topic / Purpose |
-|------|-----------------|
-| [`01-Array-of-Students.ts`](Unit-1/assignment-02/01-Array-of-Students.ts) | Typed array of student objects |
-| [`02-StudentList-using-Props.ts`](Unit-1/assignment-02/02-StudentList-using-Props.ts) | Student list rendering via React props |
-| [`03-Student-Result-Page.ts`](Unit-1/assignment-02/03-Student-Result-Page.ts) | Student examination result view |
-| [`04-Student-Interface.ts`](Unit-1/assignment-02/04-Student-Interface.ts) | TypeScript interface contract definitions |
-| [`05-Simple-Student-Management-Page.ts`](Unit-1/assignment-02/05-Simple-Student-Management-Page.ts) | Interactive student management UI |
-
-#### `nextjs-programs` — Next.js Applications & TS Utilities
-- **`first-app/`**: Next.js App Router with modular layouts, custom routes (`/about`, `/contact`, `/header`, `/footer`, `/student`), global styling, `loading.tsx`, and `global-error.tsx`.
-- **`second-app/`**: App Router structure demonstrating dashboard and static sub-pages.
-- **`env_variable/`**: Next.js app showcasing server vs. client environment variables (`NEXT_PUBLIC_`).
-- **`typescript-programs/`**: Core TypeScript demos including interfaces (`01-interface.ts`), prop typing (`studentProps.ts`), arrow functions, and data types.
-
----
-
-### Unit 2 — Advanced Routing, State & Styling
-
-#### `assignment-01` — Component Architecture
-- **`reusable-button-component/`**: Reusable Button component featuring customizable variants, event handling, and prop typing.
-- **`user-card/`**: Card UI component for displaying user metadata, avatars, and bio details.
-
-#### `dynamic-routes` — Dynamic Routes & Rendering Strategies
-Comprehensive Next.js application demonstrating:
-- **Dynamic & Nested Routing**: `app/products/[id]`, `app/student/[id]`, `app/nested/[category]/[id]`.
-- **Data Fetching Strategies**: Client-side rendering (`CSR`), Server-side rendering (`SSR`), and SWR integration (`client-swr`).
-- **Styling Methodologies**: Inline CSS, CSS Modules (`*.module.css`), Tailwind CSS, Conditional Styling, and Dynamic Theme Styling.
-- **Error Boundaries**: Custom error pages and boundary handling (`app/clientError/number`).
-
----
+```bash
+npx tsx Unit-1/assignment-01/06-check-prime.ts
+```
 
 ## Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| [Next.js 14+](https://nextjs.org/) | React Framework (App Router) |
-| [TypeScript](https://www.typescriptlang.org/) | Type Safety & Structural Typing |
-| [React 18/19](https://react.dev/) | UI Component Architecture |
-| [Tailwind CSS](https://tailwindcss.com/) | Utility-First Styling |
-| [SWR](https://swr.vercel.app/) | Stale-While-Revalidate Data Fetching |
-
----
-
-
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- SWR
